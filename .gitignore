@@ -1,0 +1,14 @@
+# Termux / system
+.bash_history
+.sqlite_history
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Env
+.env
